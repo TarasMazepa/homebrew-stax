@@ -13,15 +13,6 @@ Exploratory scratchpad for backlog ideas, investigative spikes, architectural in
     - [ ] Inspect `.github/workflows/update.yml` where `dart-lang/dart` is tapped/used.
     - [ ] Add `brew trust dart-lang/dart` before invoking formula commands and re-run `update.yml`.
 
----
-
-- [ ] **2. Migrate Non-Kebab-Case Markdown Files to `kebab-case`**
-  - **Idea**: Rename remaining uppercase/underscore markdown files to pure `kebab-case` per `agents.md` and update any internal or workflow references to them.
-  - **Context**: `repository-seed` standardized markdown naming to pure `kebab-case` (`agents.md`, `readme.md`, `tolooks.md`, `more-agents.md`).
-  - **Investigation**:
-    - [ ] Rename `README.md` → `readme.md` and update references
-    - [ ] Rename `TOLOOKS.md` → `tolooks.md` and update references
-
 ## Resolved Architectural Decisions
 
 *(No resolved architectural decisions recorded yet.)*
@@ -30,5 +21,5 @@ Exploratory scratchpad for backlog ideas, investigative spikes, architectural in
 
 ## Related Documentation
 
-- [AGENTS.md](AGENTS.md) — Agent guidelines and ToLooks rules.
-- [docs/seeded/tolooks/README.md](docs/seeded/tolooks/README.md) — ToLooks concept and lifecycle guide.
+- [agents.md](agents.md) — Agent guidelines and ToLooks rules.
+- [docs/seeded/tolooks/readme.md](docs/seeded/tolooks/readme.md) — ToLooks concept and lifecycle guide.

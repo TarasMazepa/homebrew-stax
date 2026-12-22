@@ -10,7 +10,7 @@ class Stax < Formula
     url "https://github.com/TarasMazepa/stax/releases/download/#{version}/linux-x64.zip"
     sha256 '12b966d17cbc64b7da0bc5c9213f80411353c487982bc74e694365ff731dc3ad' # linux-x64
   else
-    depends_on 'dart-lang/dart/dart@3.12.0' => :build
+    depends_on 'dart-lang/dart/dart@3.14.4' => :build
     url "https://github.com/TarasMazepa/stax.git", tag: "#{version}"
   end
 
